@@ -10,7 +10,7 @@
     "rollup": "node rollup.js"
   },
   "dependencies": {
-    "better-sqlite3": "13.0.3",
+    "better-sqlite3": "13.2.0",
     "echarts": "6.1.0",
     "geoip-lite": "2.0.3"
   },
